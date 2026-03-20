@@ -1,8 +1,19 @@
-# ECG app via Streamlit
+# ECG Streamlit App
 
-This app processes ECG signals and estimates heartrate.
+This project processes ECG signals and estimates heart rate using Python.
 
-Features:
-- ECG signal filtering
-- Heart rate estimation
-- Visualization plots
+## Features
+
+* Signal filtering (HPF, LPF, Notch)
+* R-peak detection
+* Heart rate estimation
+* Visualization using matplotlib
+
+## Installation
+
+pip install -r requirements.txt
+
+## Run the app
+
+streamlit run app.py
+
